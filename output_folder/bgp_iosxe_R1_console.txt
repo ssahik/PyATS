@@ -1,0 +1,69 @@
++++ R1 with via 'cli': executing command 'show bgp all summary' +++
+show bgp all summary
+% BGP not active
+
+R1#
++++ R1 with via 'cli': executing command 'show ip bgp template peer-session' +++
+show ip bgp template peer-session
+No templates configured
+
+R1#
++++ R1 with via 'cli': executing command 'show ip bgp template peer-policy' +++
+show ip bgp template peer-policy
+No templates configured
+
+R1#
++++ R1 with via 'cli': executing command 'show vrf detail | inc \(VRF' +++
+show vrf detail | inc \(VRF
+R1#
++++ R1 with via 'cli': executing command 'show bgp all cluster-ids' +++
+show bgp all cluster-ids
+% BGP not active
+
+R1#
++++ R1 with via 'cli': executing command 'show ip bgp all dampening parameters' +++
+show ip bgp all dampening parameters
+% BGP not active
+
+R1#
++++ R1 with via 'cli': executing command 'show bgp all neighbors' +++
+show bgp all neighbors
+% BGP not active
+
+R1#
++++ R1 with via 'cli': executing command 'show bgp all' +++
+show bgp all
+% BGP not active
+
+R1#
++++ R1 with via 'cli': executing command 'show bgp all detail' +++
+show bgp all detail
+% BGP not active
+
+R1#
+.libs.parser.iosxe.show_ip_bgp.ShowIpBgpAllDampeningParameters'> on <unicon.plugins.iosxe.csr1000v.IosXECsr1000vSingleRpConnection object at 0x7f375fbe7620>
+Show Command: show ip bgp all dampening parameters
+Parser Output is empty
+Could not learn <class 'genie.libs.parser.iosxe.show_bgp.ShowBgpAllNeighbors'> on <unicon.plugins.iosxe.csr1000v.IosXECsr1000vSingleRpConnection object at 0x7f375fbe7620>
+Show Command: show bgp all neighbors 
+Parser Output is empty
+Could not learn <class 'genie.libs.parser.iosxe.show_bgp.ShowBgpAll'> on <unicon.plugins.iosxe.csr1000v.IosXECsr1000vSingleRpConnection object at 0x7f375fbe7620>
+Show Command: show bgp all
+Parser Output is empty
+Could not learn <class 'genie.libs.parser.iosxe.show_bgp.ShowBgpAllDetail'> on <unicon.plugins.iosxe.csr1000v.IosXECsr1000vSingleRpConnection object at 0x7f375fbe7620>
+Show Command: show bgp all detail
+Parser Output is empty
++====================================================================================================================================================+
+| Commands for learning feature 'Bgp'                                                                                                                |
++====================================================================================================================================================+
+| - Commands with empty output                                                                                                                       |
+|----------------------------------------------------------------------------------------------------------------------------------------------------|
+|   cmd: <class 'genie.libs.parser.iosxe.show_bgp.ShowBgpAllSummary'>, arguments: {'address_family':'','vrf':''}                                     |
+|   cmd: <class 'genie.libs.parser.iosxe.show_ip_bgp.ShowIpBgpTemplatePeerSession'>                                                                  |
+|   cmd: <class 'genie.libs.parser.iosxe.show_ip_bgp.ShowIpBgpTemplatePeerPolicy'>                                                                   |
+|   cmd: <class 'genie.libs.parser.iosxe.show_bgp.ShowBgpAllClusterIds'>                                                                             |
+|   cmd: <class 'genie.libs.parser.iosxe.show_ip_bgp.ShowIpBgpAllDampeningParameters'>                                                               |
+|   cmd: <class 'genie.libs.parser.iosxe.show_bgp.ShowBgpAllNeighbors'>, arguments: {'address_family':'','neighbor':''}                              |
+|   cmd: <class 'genie.libs.parser.iosxe.show_bgp.ShowBgpAll'>, arguments: {'address_family':''}                                                     |
+|   cmd: <class 'genie.libs.parser.iosxe.show_bgp.ShowBgpAllDetail'>, arguments: {'address_family':'','vrf':''}                                      |
+|====================================================================================================================================================|

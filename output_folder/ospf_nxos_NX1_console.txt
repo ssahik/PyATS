@@ -1,0 +1,404 @@
++++ NX1(alias=nx1) with via 'cli': executing command 'show feature' +++
+show feature
+Feature Name          Instance  State   
+--------------------  --------  --------
+Flexlink               1          disabled
+analytics              1          disabled
+app-hosting            1          disabled
+bash-shell             1          enabled 
+bfd                    1          disabled
+bgp                    1          disabled
+bluez                  1          disabled
+bulkstat               1          disabled
+cable-management       1          disabled
+container-tracker      1          disabled
+cryptopqc              1          disabled
+macsec                 1          disabled
+dhcp                   1          disabled
+dot1x                  1          disabled
+eigrp                  1          disabled
+eigrp                  2          disabled
+eigrp                  3          disabled
+eigrp                  4          disabled
+eigrp                  5          disabled
+eigrp                  6          disabled
+eigrp                  7          disabled
+eigrp                  8          disabled
+eigrp                  9          disabled
+eigrp                  10         disabled
+eigrp                  11         disabled
+eigrp                  12         disabled
+eigrp                  13         disabled
+eigrp                  14         disabled
+eigrp                  15         disabled
+eigrp                  16         disabled
+enm                    1          disabled
+epbr                   1          disabled
+eth-port-sec           1          disabled
+evb                    1          disabled
+evc                    1          disabled
+evmed                  1          disabled
+fabric-access          1          disabled
+fport-channel-trunk    1          disabled
+fsync_mgr              1          disabled
+grpc                   1          disabled
+grpctunnel             1          disabled
+hardware-telemetry     1          disabled
+hmm                    1          disabled
+hsrp_engine            1          disabled
+icam                   1          enabled 
+imp                    1          disabled
+interface-vlan         1          disabled
+intersight             1          enabled 
+isis                   1          disabled
+isis                   2          disabled
+isis                   3          disabled
+isis                   4          disabled
+isis                   5          disabled
+isis                   6          disabled
+isis                   7          disabled
+isis                   8          disabled
+isis                   9          disabled
+isis                   10         disabled
+isis                   11         disabled
+isis                   12         disabled
+isis                   13         disabled
+isis                   14         disabled
+isis                   15         disabled
+isis                   16         disabled
+itd                    1          disabled
+l2vpn                  1          disabled
+l3vpn                  1          disabled
+lacp                   1          disabled
+ldap                   1          disabled
+ldp                    1          disabled
+license-smart          1          enabled 
+lldp                   1          disabled
+mdns                   1          disabled
+mpls-evpn              1          disabled
+mpls_oam               1          disabled
+mpls_static            1          disabled
+msdp                   1          disabled
+mvpn                   1          disabled
+mvrp                   1          disabled
+nat                    1          disabled
+nbm                    1          disabled
+netconf                1          disabled
+ngmvpn                 1          disabled
+ngoam                  1          disabled
+npiv                   1          disabled
+nve                    1          disabled
+nxapi                  1          disabled
+nxsdk_app1             1          disabled
+nxsdk_app10            1          disabled
+nxsdk_app11            1          disabled
+nxsdk_app12            1          disabled
+nxsdk_app13            1          disabled
+nxsdk_app14            1          disabled
+nxsdk_app15            1          disabled
+nxsdk_app16            1          disabled
+nxsdk_app17            1          disabled
+nxsdk_app18            1          disabled
+nxsdk_app19            1          disabled
+nxsdk_app2             1          disabled
+nxsdk_app20            1          disabled
+nxsdk_app21            1          disabled
+nxsdk_app22            1          disabled
+nxsdk_app23            1          disabled
+nxsdk_app24            1          disabled
+nxsdk_app25            1          disabled
+nxsdk_app26            1          disabled
+nxsdk_app27            1          disabled
+nxsdk_app28            1          disabled
+nxsdk_app29            1          disabled
+nxsdk_app3             1          disabled
+nxsdk_app30            1          disabled
+nxsdk_app31            1          disabled
+nxsdk_app32            1          disabled
+nxsdk_app4             1          disabled
+nxsdk_app5             1          disabled
+nxsdk_app6             1          disabled
+nxsdk_app7             1          disabled
+nxsdk_app8             1          disabled
+nxsdk_app9             1          disabled
+nxsdk_mgr              1          disabled
+ofm                    1          disabled
+onep                   1          disabled
+openconfig             1          disabled
+ospf                   1          enabled 
+ospf                   2          enabled(not-running)
+ospf                   3          enabled(not-running)
+ospf                   4          enabled(not-running)
+ospf                   5          enabled(not-running)
+ospf                   6          enabled(not-running)
+ospf                   7          enabled(not-running)
+ospf                   8          enabled(not-running)
+ospf                   9          enabled(not-running)
+ospf                   10         enabled(not-running)
+ospf                   11         enabled(not-running)
+ospf                   12         enabled(not-running)
+ospf                   13         enabled(not-running)
+ospf                   14         enabled(not-running)
+ospf                   15         enabled(not-running)
+ospf                   16         enabled(not-running)
+ospfv3                 1          disabled
+ospfv3                 2          disabled
+ospfv3                 3          disabled
+ospfv3                 4          disabled
+ospfv3                 5          disabled
+ospfv3                 6          disabled
+ospfv3                 7          disabled
+ospfv3                 8          disabled
+ospfv3                 9          disabled
+ospfv3                 10         disabled
+ospfv3                 11         disabled
+ospfv3                 12         disabled
+ospfv3                 13         disabled
+ospfv3                 14         disabled
+ospfv3                 15         disabled
+ospfv3                 16         disabled
+pbr                    1          disabled
+pim                    1          disabled
+pim6                   1          disabled
+plb                    1          disabled
+poe                    1          disabled
+private-vlan           1          disabled
+privilege              1          disabled
+ptp                    1          disabled
+restconf               1          disabled
+rip                    1          disabled
+rip                    2          disabled
+rip                    3          disabled
+rip                    4          disabled
+rise                   1          disabled
+scheduler              1          disabled
+scpServer              1          disabled
+security-group         1          disabled
+segment-routing        1          disabled
+sflow                  1          disabled
+sftpServer             1          disabled
+sla_responder          1          disabled
+sla_sender             1          disabled
+sla_twamp              1          disabled
+smart-channel          1          disabled
+srte                   1          disabled
+srv6                   1          disabled
+sshServer              1          enabled 
+tacacs                 1          disabled
+tap-aggregation        1          disabled
+telemetry              1          disabled
+telnetServer           1          disabled
+tpmon                  1          disabled
+tun_enc_mgr            1          disabled
+tunnel                 1          disabled
+udld                   1          disabled
+vmfex                  1          disabled
+vmtracker              1          disabled
+vni                    1          disabled
+vnseg_vlan             1          disabled
+vpc                    1          disabled
+vrrp                   1          disabled
+vrrpv3                 1          disabled
+vtp                    1          disabled
+NX1# 
++++ NX1(alias=nx1) with via 'cli': executing command 'show ip ospf vrf all' +++
+show ip ospf vrf all
+
+ Routing Process 1 with ID 5.5.5.5 VRF default
+ Routing Process Instance Number 1
+ Stateful High Availability enabled
+ Graceful-restart is configured
+   Grace period: 60 state: Inactive 
+   Last graceful restart exit status: None
+ Supports only single TOS(TOS0) routes
+ Supports opaque LSA
+ Administrative distance 110
+ Reference Bandwidth is 40000 Mbps
+ SPF throttling delay time of 200.000 msecs,
+   SPF throttling hold time of 1000.000 msecs, 
+   SPF throttling maximum wait time of 5000.000 msecs
+ LSA throttling start time of 0.000 msecs,
+   LSA throttling hold interval of 5000.000 msecs, 
+   LSA throttling maximum wait time of 5000.000 msecs
+ Minimum LSA arrival 1000.000 msec
+ LSA group pacing timer 10 secs
+ Maximum paths to destination 8
+ Number of external LSAs 0, checksum sum 0
+ Number of opaque AS LSAs 0, checksum sum 0
+ Number of areas is 1, 1 normal, 0 stub, 0 nssa
+ Number of active areas is 1, 1 normal, 0 stub, 0 nssa
+ Install discard route for summarized external routes.
+ Install discard route for summarized internal routes.
+ Number of new LSAs originated : 5
+ Number of new LSAs received : 13
+ RFC1583: Disabled, IOS Compatibility: Disabled
+   Area BACKBONE(0.0.0.0) 
+        Area has existed for 05:13:52
+        Interfaces in this area: 2 Active interfaces: 2
+        Passive interfaces: 0  Loopback interfaces: 1
+        No authentication available
+        SPF calculation has run 6 times
+         Last SPF ran for 0.000397s
+        Area ranges are
+        Number of LSAs: 2, checksum sum 0x15cf0
+NX1# 
++++ NX1(alias=nx1) with via 'cli': executing command 'show ip ospf mpls ldp interface vrf all' +++
+show ip ospf mpls ldp interface vrf all
+Ethernet1/1 - Process ID 1 VRF default, area 0.0.0.0
+    LDP Autoconfig not enabled
+    LDP Sync not enabled, not required
+    State P2P, Network type P2P
+loopback0 - Process ID 1 VRF default, area 0.0.0.0
+    LDP Autoconfig not enabled
+    LDP Sync not enabled, not required
+    State LOOPBACK, Network type LOOPBACK
+NX1# 
++++ NX1(alias=nx1) with via 'cli': executing command 'show ip ospf database router detail vrf all' +++
+show ip ospf database router detail vrf all
+        OSPF Router with ID (5.5.5.5) (Process ID 1 VRF default)
+
+                Router Link States (Area 0.0.0.0)
+
+   LS age: 639
+   Options: 0x22 (No TOS-capability, DC)
+   LS Type: Router Links
+   Link State ID: 1.1.1.1 
+   Advertising Router: 1.1.1.1
+   LS Seq Number: 0x8000000e
+   Checksum: 0x9f30
+   Length: 60
+    Number of links: 3
+
+     Link connected to: a Stub Network
+      (Link ID) Network/Subnet Number: 1.1.1.1
+      (Link Data) Network Mask: 255.255.255.255
+       Number of TOS metrics: 0
+         TOS   0 Metric: 1
+
+     Link connected to: a Router (point-to-point)
+     (Link ID) Neighboring Router ID: 5.5.5.5
+     (Link Data) Router Interface address: 10.0.0.1
+       Number of TOS metrics: 0
+         TOS   0 Metric: 1
+
+     Link connected to: a Stub Network
+      (Link ID) Network/Subnet Number: 10.0.0.0
+      (Link Data) Network Mask: 255.255.255.0
+       Number of TOS metrics: 0
+         TOS   0 Metric: 1
+
+   LS age: 582
+   Options: 0x2 (No TOS-capability, No DC)
+   LS Type: Router Links
+   Link State ID: 5.5.5.5 
+   Advertising Router: 5.5.5.5
+   LS Seq Number: 0x80000010
+   Checksum: 0xbdc0
+   Length: 60
+    Number of links: 3
+
+     Link connected to: a Router (point-to-point)
+     (Link ID) Neighboring Router ID: 1.1.1.1
+     (Link Data) Router Interface address: 10.0.0.2
+       Number of TOS metrics: 0
+         TOS   0 Metric: 40
+
+     Link connected to: a Stub Network
+      (Link ID) Network/Subnet Number: 10.0.0.0
+      (Link Data) Network Mask: 255.255.255.0
+       Number of TOS metrics: 0
+         TOS   0 Metric: 40
+
+     Link connected to: a Stub Network
+      (Link ID) Network/Subnet Number: 5.5.5.5
+      (Link Data) Network Mask: 255.255.255.255
+       Number of TOS metrics: 0
+         TOS   0 Metric: 1
+
+
+NX1# 
++++ NX1(alias=nx1) with via 'cli': executing command 'show ip ospf database network detail vrf all' +++
+show ip ospf database network detail vrf all
+        OSPF Router with ID (5.5.5.5) (Process ID 1 VRF default)
+
+NX1# 
++++ NX1(alias=nx1) with via 'cli': executing command 'show ip ospf database summary detail vrf all' +++
+show ip ospf database summary detail vrf all
+        OSPF Router with ID (5.5.5.5) (Process ID 1 VRF default)
+
+NX1# 
++++ NX1(alias=nx1) with via 'cli': executing command 'show ip ospf database external detail vrf all' +++
+show ip ospf database external detail vrf all
+        OSPF Router with ID (5.5.5.5) (Process ID 1 VRF default)
+
+NX1# 
++++ NX1(alias=nx1) with via 'cli': executing command 'show ip ospf database opaque-area detail vrf all' +++
+show ip ospf database opaque-area detail vrf all
+        OSPF Router with ID (5.5.5.5) (Process ID 1 VRF default)
+
+NX1# 
++++ NX1(alias=nx1) with via 'cli': executing command 'show ip ospf virtual-links vrf all' +++
+show ip ospf virtual-links vrf all
+NX1# 
++++ NX1(alias=nx1) with via 'cli': executing command 'show ip ospf interface vrf all' +++
+show ip ospf interface vrf all
+ Ethernet1/1 is up, line protocol is up
+    IP address 10.0.0.2/24
+    Process ID 1 VRF default, area 0.0.0.0
+    Enabled by interface configuration
+    State P2P, Network type P2P, cost 40
+    Index 1, Transmit delay 1 sec
+    1 Neighbors, flooding to 1, adjacent with 1
+    Timer intervals: Hello 10, Dead 40, Wait 40, Retransmit 5
+      Hello timer due in 00:00:02
+    No authentication
+    Number of opaque link LSAs: 0, checksum sum 0
+    Interface ospf state change count: 4
+ loopback0 is up, line protocol is up
+    IP address 5.5.5.5/32
+    Process ID 1 VRF default, area 0.0.0.0
+    Enabled by interface configuration
+    State LOOPBACK, Network type LOOPBACK, cost 1
+    Index 2
+NX1# 
++++ NX1(alias=nx1) with via 'cli': executing command 'show ip ospf neighbors detail vrf all' +++
+show ip ospf neighbors detail vrf all
+ Neighbor 1.1.1.1, interface address 10.0.0.1
+    Process ID 1 VRF default, in area 0.0.0.0 via interface Ethernet1/1
+    State is FULL, 4 state changes, last change 05:13:14
+    Hello options 0x12, dbd options 0x52
+    Last non-hello packet received 00:09:42
+      Dead timer due in 00:00:34
+
+NX1# 
++++ NX1(alias=nx1) with via 'cli': executing command 'show ip ospf sham-links vrf all' +++
+show ip ospf sham-links vrf all
+                   ^
+% Invalid command at '^' marker.
+NX1# 
+Could not learn <class 'genie.libs.parser.nxos.show_ospf.ShowIpOspfShamLinks'> on <unicon.plugins.nxos.NxosSingleRpConnection object at 0x7f375afeff20>
+Invalid command has been executed
++====================================================================================================================================================+
+| Commands for learning feature 'Ospf'                                                                                                               |
++====================================================================================================================================================+
+| - Parsed commands                                                                                                                                  |
+|----------------------------------------------------------------------------------------------------------------------------------------------------|
+|   cmd: <class 'genie.libs.parser.nxos.show_feature.ShowFeature'>                                                                                   |
+|   cmd: <class 'genie.libs.parser.nxos.show_ospf.ShowIpOspf'>, arguments: {'vrf':'all'}                                                             |
+|   cmd: <class 'genie.libs.parser.nxos.show_ospf.ShowIpOspfMplsLdpInterface'>, arguments: {'interface':'','vrf':'all'}                              |
+|   cmd: <class 'genie.libs.parser.nxos.show_ospf.ShowIpOspfDatabaseRouterDetail'>, arguments: {'vrf':'all'}                                         |
+|   cmd: <class 'genie.libs.parser.nxos.show_ospf.ShowIpOspfDatabaseNetworkDetail'>, arguments: {'vrf':'all'}                                        |
+|   cmd: <class 'genie.libs.parser.nxos.show_ospf.ShowIpOspfDatabaseSummaryDetail'>, arguments: {'vrf':'all'}                                        |
+|   cmd: <class 'genie.libs.parser.nxos.show_ospf.ShowIpOspfDatabaseExternalDetail'>, arguments: {'vrf':'all'}                                       |
+|   cmd: <class 'genie.libs.parser.nxos.show_ospf.ShowIpOspfDatabaseOpaqueAreaDetail'>, arguments: {'vrf':'all'}                                     |
+|   cmd: <class 'genie.libs.parser.nxos.show_ospf.ShowIpOspfInterface'>, arguments: {'interface':'','vrf':'all'}                                     |
+|   cmd: <class 'genie.libs.parser.nxos.show_ospf.ShowIpOspfNeighborDetail'>, arguments: {'neighbor':'','vrf':'all'}                                 |
+|====================================================================================================================================================|
+| - Commands not accepted on the device                                                                                                              |
+|----------------------------------------------------------------------------------------------------------------------------------------------------|
+|   cmd: <class 'genie.libs.parser.nxos.show_ospf.ShowIpOspfShamLinks'>, arguments: {'vrf':'all'}                                                    |
+|====================================================================================================================================================|
+| - Commands with empty output                                                                                                                       |
+|----------------------------------------------------------------------------------------------------------------------------------------------------|
+|   cmd: <class 'genie.libs.parser.nxos.show_ospf.ShowIpOspfVirtualLinks'>, arguments: {'vrf':'all'}                                                 |
+|====================================================================================================================================================|

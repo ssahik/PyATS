@@ -1,0 +1,56 @@
+
+2025-12-07 23:03:43,392: %UNICON-INFO: +++ NX2 logfile output_folder/connection_NX2.txt +++
+
+2025-12-07 23:03:43,393: %UNICON-INFO: +++ Unicon plugin nxos (unicon.plugins.nxos) +++
+User Access Verification
+
+
+2025-12-07 23:03:44,509: %UNICON-INFO: +++ connection to spawn: ssh -l cisco 192.168.86.134, id: 139875801402640 +++
+
+2025-12-07 23:03:44,510: %UNICON-INFO: connection to NX2
+(cisco@192.168.86.134) Password: 
+
+Cisco NX-OS Software
+Copyright (c) 2002-2024, Cisco Systems, Inc. All rights reserved.
+Nexus 9000v software ("Nexus 9000v Software") and related documentation,
+files or other reference materials ("Documentation") are
+the proprietary property and confidential information of Cisco
+Systems, Inc. ("Cisco") and are protected, without limitation,
+pursuant to United States and International copyright and trademark
+laws in the applicable jurisdiction which provide civil and criminal
+penalties for copying or distribution without Cisco's authorization.
+
+Any use or disclosure, in whole or in part, of the Nexus 9000v Software
+or Documentation to any third party for any purposes is expressly
+prohibited except as otherwise authorized by Cisco in writing.
+The copyrights to certain works contained herein are owned by other
+third parties and are used and distributed under license. Some parts
+of this software may be covered under the GNU Public License or the
+GNU Lesser General Public License. A copy of each such license is
+available at
+http://www.gnu.org/licenses/gpl.html and
+http://www.gnu.org/licenses/lgpl.html
+***************************************************************************
+*  Nexus 9000v is strictly limited to use for evaluation, demonstration   *
+*  and NX-OS education. Any use or disclosure, in whole or in part of     *
+*  the Nexus 9000v Software or Documentation to any third party for any   *
+*  purposes is expressly prohibited except as otherwise authorized by     *
+*  Cisco in writing.                                                      *
+***************************************************************************
+NX2# 
+
+2025-12-07 23:03:45,674: %UNICON-INFO: Storing credentials from default as current_credentials
+
+2025-12-07 23:03:45,674: %UNICON-INFO: +++ initializing handle +++
+
+2025-12-07 23:03:45,812: %UNICON-INFO: +++ NX2(alias=nx2) with via 'cli': executing command 'term length 0' +++
+term length 0
+NX2# 
+
+2025-12-07 23:03:46,052: %UNICON-INFO: +++ NX2(alias=nx2) with via 'cli': executing command 'term width 511' +++
+term width 511
+NX2# 
+
+2025-12-07 23:03:46,319: %UNICON-INFO: +++ NX2(alias=nx2) with via 'cli': executing command 'terminal session-timeout 0' +++
+terminal session-timeout 0
+NX2# 

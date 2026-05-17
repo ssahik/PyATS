@@ -1,0 +1,56 @@
+devices:
+    NX1:
+        type: 'router'
+        os: 'nxos'
+        platform: n9kv
+        alias: 'nx1'
+        credentials:
+            default:
+                username: cisco
+                password: cisco
+        connections:
+            cli:
+                protocol: ssh
+                ip: "192.168.86.133"
+
+    NX2:
+        type: 'router'
+        os: 'nxos'
+        platform: n9kv
+        alias: 'nx2'
+        credentials:
+            default:
+                username: cisco
+                password: cisco
+        connections:
+            cli:
+                protocol: ssh
+                ip: "192.168.86.134"
+
+    R1:
+        type: 'router'
+        os: 'iosxe'
+        platform: csr1000v
+        alias: 'R1'
+        credentials:
+            default:
+                username: cisco
+                password: cisco
+        connections:
+            cli:
+                protocol: ssh
+                ip: "192.168.86.130"
+
+    R2:
+        type: 'router'
+        os: 'iosxe'
+        platform: csr1000v
+        alias: 'R2'
+        credentials:
+            default:
+                username: cisco
+                password: cisco
+        connections:
+            cli:
+                protocol: ssh
+                ip: "192.168.86.131"
